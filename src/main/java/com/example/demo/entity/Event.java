@@ -14,9 +14,27 @@ public class Event {
     private LocalDateTime createdOn;
     private boolean isPublic;
     
+    public Event() {
+    }
+    
+    public Event(long id, String title, String description, String category, String location, LocalDateTime startTime,
+            LocalDateTime endTime, User organizer, LocalDateTime createdOn, boolean isPublic) {
+        this.id = id;
+        this.title = title;
+        this.description = description;
+        this.category = category;
+        this.location = location;
+        this.startTime = startTime;
+        this.endTime = endTime;
+        this.organizer = organizer;
+        this.createdOn = createdOn;
+        this.isPublic = isPublic;
+    }
+
     public long getId() {
         return id;
     }
+    
     public void setId(long id) {
         this.id = id;
     }
